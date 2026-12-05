@@ -93,22 +93,40 @@ How I try to work: write it like a model card — clear inputs, measurable outpu
 <div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
 
   <a href="https://github.com/Shr1mpTop/Buffotte">
-    <img src="https://github-readme-stats-weld-omega.vercel.app/api/pin/?username=Shr1mpTop&repo=Buffotte&theme=default&hide_border=true" width="48%"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-weld-omega.vercel.app/api/pin/?username=Shr1mpTop&repo=Buffotte&theme=dark&hide_border=true" />
+      <img src="https://github-readme-stats-weld-omega.vercel.app/api/pin/?username=Shr1mpTop&repo=Buffotte&theme=default&hide_border=true" width="48%"/>
+    </picture>
   </a>
   <a href="https://github.com/Shr1mpTop/Singapore-Major-Fan-Consensus-Protocol">
-    <img src="https://github-readme-stats-weld-omega.vercel.app/api/pin/?username=Shr1mpTop&repo=Singapore-Major-Fan-Consensus-Protocol&theme=default&hide_border=true" width="48%"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-weld-omega.vercel.app/api/pin/?username=Shr1mpTop&repo=Singapore-Major-Fan-Consensus-Protocol&theme=dark&hide_border=true" />
+      <img src="https://github-readme-stats-weld-omega.vercel.app/api/pin/?username=Shr1mpTop&repo=Singapore-Major-Fan-Consensus-Protocol&theme=default&hide_border=true" width="48%"/>
+    </picture>
   </a>
   <a href="https://github.com/Shr1mpTop/Fate-s_Echo">
-    <img src="https://github-readme-stats-weld-omega.vercel.app/api/pin/?username=Shr1mpTop&repo=Fate-s_Echo&theme=default&hide_border=true" width="48%"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-weld-omega.vercel.app/api/pin/?username=Shr1mpTop&repo=Fate-s_Echo&theme=dark&hide_border=true" />
+      <img src="https://github-readme-stats-weld-omega.vercel.app/api/pin/?username=Shr1mpTop&repo=Fate-s_Echo&theme=default&hide_border=true" width="48%"/>
+    </picture>
   </a>
   <a href="https://github.com/Shr1mpTop/hezhili.online">
-    <img src="https://github-readme-stats-weld-omega.vercel.app/api/pin/?username=Shr1mpTop&repo=hezhili.online&theme=default&hide_border=true" width="48%"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-weld-omega.vercel.app/api/pin/?username=Shr1mpTop&repo=hezhili.online&theme=dark&hide_border=true" />
+      <img src="https://github-readme-stats-weld-omega.vercel.app/api/pin/?username=Shr1mpTop&repo=hezhili.online&theme=default&hide_border=true" width="48%"/>
+    </picture>
   </a>
   <a href="https://github.com/Shr1mpTop/Twikk">
-    <img src="https://github-readme-stats-weld-omega.vercel.app/api/pin/?username=Shr1mpTop&repo=Twikk&theme=default&hide_border=true" width="48%"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-weld-omega.vercel.app/api/pin/?username=Shr1mpTop&repo=Twikk&theme=dark&hide_border=true" />
+      <img src="https://github-readme-stats-weld-omega.vercel.app/api/pin/?username=Shr1mpTop&repo=Twikk&theme=default&hide_border=true" width="48%"/>
+    </picture>
   </a>
   <a href="https://github.com/Shr1mpTop/Gastrointestinal-Diagnosis-System">
-    <img src="https://github-readme-stats-weld-omega.vercel.app/api/pin/?username=Shr1mpTop&repo=Gastrointestinal-Diagnosis-System&theme=default&hide_border=true" width="48%"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-weld-omega.vercel.app/api/pin/?username=Shr1mpTop&repo=Gastrointestinal-Diagnosis-System&theme=dark&hide_border=true" />
+      <img src="https://github-readme-stats-weld-omega.vercel.app/api/pin/?username=Shr1mpTop&repo=Gastrointestinal-Diagnosis-System&theme=default&hide_border=true" width="48%"/>
+    </picture>
   </a>
 </div>
 
