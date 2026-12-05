@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="190" viewBox="0 0 850 190" role="img" aria-label="He Zhili — AI Perception Algorithm Engineer, CATL IMD">
+  <!-- 背景 -->
+  <rect width="850" height="190" fill="#ffffff"/>
+  <line x1="0" y1="189.5" x2="850" y2="189.5" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- 右侧：克制的点阵纹理（感知=离散点→连续场景），静态低透明度 -->
+  <g fill="#0a66c2">
+    <circle cx="642" cy="60"  r="2.5" opacity="0.10"/>
+    <circle cx="668" cy="60"  r="2.5" opacity="0.22"/>
+    <circle cx="694" cy="60"  r="2.5" opacity="0.08"/>
+    <circle cx="720" cy="60"  r="2.5" opacity="0.18"/>
+    <circle cx="746" cy="60"  r="2.5" opacity="0.30"/>
+    <circle cx="772" cy="60"  r="2.5" opacity="0.10"/>
+    <circle cx="798" cy="60"  r="2.5" opacity="0.16"/>
+    <circle cx="642" cy="88"  r="2.5" opacity="0.16"/>
+    <circle cx="668" cy="88"  r="2.5" opacity="0.08"/>
+    <circle cx="694" cy="88"  r="2.5" opacity="0.28"/>
+    <circle cx="720" cy="88"  r="2.5" opacity="0.12"/>
+    <circle cx="746" cy="88"  r="2.5" fill="none" stroke="#0a66c2" stroke-opacity="0.30"/>
+    <circle cx="772" cy="88"  r="2.5" opacity="0.20"/>
+    <circle cx="798" cy="88"  r="2.5" opacity="0.08"/>
+    <circle cx="642" cy="116" r="2.5" opacity="0.24"/>
+    <circle cx="668" cy="116" r="2.5" opacity="0.12"/>
+    <circle cx="694" cy="116" r="2.5" opacity="0.08"/>
+    <circle cx="720" cy="116" r="2.5" fill="none" stroke="#0a66c2" stroke-opacity="0.25"/>
+    <circle cx="746" cy="116" r="2.5" opacity="0.16"/>
+    <circle cx="772" cy="116" r="2.5" opacity="0.28"/>
+    <circle cx="798" cy="116" r="2.5" opacity="0.10"/>
+    <circle cx="642" cy="144" r="2.5" opacity="0.08"/>
+    <circle cx="668" cy="144" r="2.5" opacity="0.18"/>
+    <circle cx="694" cy="144" r="2.5" opacity="0.24"/>
+    <circle cx="720" cy="144" r="2.5" opacity="0.10"/>
+    <circle cx="746" cy="144" r="2.5" opacity="0.08"/>
+    <circle cx="772" cy="144" r="2.5" opacity="0.14"/>
+    <circle cx="798" cy="144" r="2.5" opacity="0.22"/>
+  </g>
+
+  <!-- 左侧：姓名 / 职位 / 单位 -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="48" y="82" font-size="44" font-weight="600" fill="#1f2328" letter-spacing="0.5">He Zhili</text>
+    <text x="48" y="120" font-size="21" font-weight="600" fill="#0a66c2">AI Perception Algorithm Engineer</text>
+    <text x="48" y="150" font-size="14.5" fill="#57606a">CATL · IMD｜宁德时代 — since August 2026</text>
+  </g>
+</svg>
