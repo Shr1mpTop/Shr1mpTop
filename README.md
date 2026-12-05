@@ -29,24 +29,26 @@
 
 ## About
 
-I am an algorithm engineer in the IMD department at **CATL (宁德时代)**, working on **AI perception** — object detection, semantic segmentation and 3D vision for industrial applications. I joined in August 2026 after completing my studies in Singapore, moving from academic research into industry. I am still early in this field and learning something new every day; what I can consistently offer is careful engineering, honest uncertainty estimates, and steady delivery.
+I am an AI perception algorithm engineer in the IMD department at **CATL (宁德时代)**, working on computer vision for smart manufacturing — object detection, semantic segmentation and 3D perception, across the full loop from data curation and training to on-site deployment.
 
-Before this, my work centered on blockchain and distributed systems — protocol design and consensus algorithm research. In my spare time I still enjoy building small tools, games and visual experiments, which keeps my curiosity honest.
+I joined in August 2026 after finishing my studies in Singapore. My route here was not a straight line: before perception, I researched blockchain consensus protocols, built a real-time data service and a medical-image diagnosis prototype, and made small games in Unity. That detour turns out to be useful — perception at production scale is as much about data, evaluation and iteration speed as it is about models.
 
-> 2026 年 8 月加入宁德时代 IMD，从事感知算法相关工作。从校园到产业，保持初学者心态，认真做好每一件小事。
+How I try to work: write it like a model card — clear inputs, measurable outputs, honest tradeoffs. The simplest model that solves the problem beats the fanciest one that almost does.
+
+> 2026 年 8 月加入宁德时代 IMD，从事工业感知算法工作。从区块链研究转向计算机视觉，保持初学者心态——把数据、评测和部署当作与模型同等重要的事。
 
 ## Experience
 
 **AI Perception Algorithm Engineer** — CATL · IMD（宁德时代） · `Aug 2026 – Present`
 
-- Developing perception algorithms for industrial scenarios: object detection, semantic segmentation, and 3D vision
-- Working across the pipeline — from data curation and model training to on-site deployment and iteration
-- Learning the domain one dataset at a time; grateful for patient and talented colleagues
+- Developing perception algorithms for smart-manufacturing scenarios: object detection, semantic segmentation, 3D vision
+- Working across the full loop — data curation, training, evaluation, on-site deployment and iteration
+- Still early in the field; taking notes the honest way, one dataset at a time
 
-**Research Focus (Earlier)** — Blockchain & Distributed Systems
+**Earlier** — Blockchain & Distributed Systems Research
 
-- Consensus algorithm design and optimization
-- Smart contract engineering and protocol prototyping
+- Consensus protocol design and optimization
+- Smart-contract engineering and protocol prototyping
 
 ## Skills
 
