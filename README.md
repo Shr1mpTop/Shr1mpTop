@@ -4,6 +4,9 @@
      v4 变更：头部双主题（light/dark SVG + <picture>）；删除贪吃蛇
      与 GitHub stats 卡（职业档案不展示 commit 计数）；About/
      Experience 去重精简；技能表瘦身；去掉自指 GitHub 徽章
+     v4.1：依个人简历（Shr1mpTop.github.io/HeZhili_CV*.pdf）补充
+     Education（NTU 硕士/UESTC 本科+奖项）与 Research（Pioneer.Cash
+     zk 隐私借贷、胃肠内窥镜 Mamba 诊断、ACE 2024 论文），实习入册
      2026.08 起就职于宁德时代 CATL · IMD — AI 感知算法工程师
      ============================================================ -->
 
@@ -46,9 +49,32 @@ How I try to work: write it like a model card — clear inputs, measurable outpu
 - Perception for smart manufacturing: detection, segmentation, 3D vision — from data curation to on-site deployment
 - Still early in the field; taking notes the honest way, one dataset at a time
 
-**Earlier** — Blockchain & Distributed Systems Research
+**R&D Intern** — Chengdu Xiaoduo Technology（成都晓多） · `Dec 2024 – Mar 2025`
 
-- Consensus protocol design & optimization · smart-contract engineering
+- Fine-tuned an LLM for e-commerce intelligent customer service across the full cycle, from data cleaning to deployment; independently built the model R&D pipeline on DataForce for automated training-data collection and cleaning (+35% processing efficiency)
+- Shipped 30+ intelligent customer-service agents for major clients (Fotile, Midea) with >90% dialogue accuracy
+
+## Education
+
+**Nanyang Technological University** — MSc in Blockchain · Singapore · `2025 – 2026`
+
+**University of Electronic Science and Technology of China** — BSc in Digital Media Technology · Chengdu · `2021 – 2025`
+
+- Model Student Scholarship ×2 · National Third Prize, National College Student Market Research Competition (2024) · University Social Practice Excellence Award (2022)
+
+## Research
+
+**Pioneer.Cash — Native Privacy Lending on Avalanche** · NTU blockchain team project · `Aug 2025 – Present`
+
+- DeFi privacy-lending protocol built on the eERC20 standard with zk-SNARKs — encrypted collateral, private loans, planned zk-bridge and DAO governance — targeting transaction-data leakage and MEV risk
+- Led the front end: privacy-asset management, lending flow and staking interaction wired to backend contracts; completed prototype development and sandbox testing — **Hackathon finalist**
+
+**Intelligent Diagnosis of Gastrointestinal Endoscopy Images** · deep learning project · `Sep 2024 – Jun 2025` · [code](https://github.com/Shr1mpTop/Gastrointestinal-Diagnosis-System)
+
+- Designed a multi-branch visual model based on the Mamba architecture; owned the full loop — preprocessing & augmentation, training/validation pipeline, hyperparameter tuning, visual analysis
+- **87.25% accuracy on the Kvasir test set**, ahead of mainstream baselines; shipped as an interactive web-based diagnostic tool
+
+**Publication** — He, Z. (2024). Pneumonia image classification using convolutional neural network. *Applied and Computational Engineering*, 67, 255–266. [paper](https://www.semanticscholar.org/paper/42aa0d54feaa1f48a18ee450b5791b8d4d32717c)
 
 ## Skills
 
