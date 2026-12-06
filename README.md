@@ -74,7 +74,7 @@ How I try to work: write it like a model card — clear inputs, measurable outpu
 - Designed a multi-branch visual model based on the Mamba architecture; owned the full loop — preprocessing & augmentation, training/validation pipeline, hyperparameter tuning, visual analysis
 - **87.25% accuracy on the Kvasir test set**, ahead of mainstream baselines; shipped as an interactive web-based diagnostic tool
 
-**Publication** — He, Z. (2024). Pneumonia image classification using convolutional neural network. *Applied and Computational Engineering*, 67, 255–266. [paper](https://www.semanticscholar.org/paper/42aa0d54feaa1f48a18ee450b5791b8d4d32717c)
+**Publication** — He, Z. (2024). Pneumonia image classification using convolutional neural network. *Applied and Computational Engineering*, 67, 255–266. [doi:10.54254/2755-2721/67/20240612](https://doi.org/10.54254/2755-2721/67/20240612)
 
 ## Skills
 
